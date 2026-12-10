@@ -266,7 +266,7 @@ See [`AI_USAGE.md`](AI_USAGE.md) for the guard rails.
 |---|---|
 | 🛠️ **Raj** | Database, pipeline, export, API routes |
 | 🔌 **Gaurav** | Connectors (Google OAuth, Gmail, WhatsApp webhook) |
-| 🧠 **Aditya** | Extraction, analysis, search, tests |
+| 🧠 **Aditya** | Extraction, analysis, search, tests, pitch |
 | 🎨 **Sachin** | Frontend, demo, pitch |
 
 ---
